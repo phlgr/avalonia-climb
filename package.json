@@ -25,7 +25,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@inlang/paraglide-js": "3.5.1",
-    "@tanstack/router-plugin": "1.170.1",
+    "@tanstack/router-plugin": "1.170.2",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
