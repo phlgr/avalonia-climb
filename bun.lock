@@ -6,7 +6,7 @@
       "name": "avalonia-climb",
       "dependencies": {
         "@fontsource-variable/fraunces": "^6.0.0",
-        "@fontsource/space-mono": "^5.2.9",
+        "@fontsource/space-mono": "^6.0.0",
         "@plausible-analytics/tracker": "^0.4.5",
         "@tanstack/react-query": "^5.101.0",
         "@tanstack/react-router": "^1.170.10",
@@ -115,7 +115,7 @@
 
     "@fontsource-variable/fraunces": ["@fontsource-variable/fraunces@6.0.2", "", {}, "sha512-XPrCYBSld7FrpOBTETVF52TcdmHpbs0b69ICQTBhzjuGeNMEVECN1BKXeilAOpjdsMXPYdIxzzFq9/4ohxyI4w=="],
 
-    "@fontsource/space-mono": ["@fontsource/space-mono@5.3.1", "", {}, "sha512-9GvOsaKXmry6gyltiNRn9fziPrYSHnAL6icqdl5KSujwjFFLaaaBjjSpZHg93LLYeoO9CQTTGpq+BH/bTmifDw=="],
+    "@fontsource/space-mono": ["@fontsource/space-mono@6.0.1", "", {}, "sha512-nGO8IzWRprRnL1EuolgRSycvjPeGSmli3AkEr88lF2L5/eAVcHDOKjAq4oIdQ4YTYDWGUebWUZZxynC+JK4+Gg=="],
 
     "@inlang/paraglide-js": ["@inlang/paraglide-js@3.5.1", "", { "dependencies": { "@inlang/recommend-sherlock": "^0.2.1", "@inlang/sdk": "^4.2.0", "commander": "11.1.0", "consola": "3.4.0", "dotenv": "^16.6.1", "jiti": "^2.7.0", "json5": "2.2.3", "magic-string": "^0.30.21", "semver": "^7.7.3", "unplugin": "^2.1.2", "urlpattern-polyfill": "^10.0.0", "valibot": "^1.4.2" }, "peerDependencies": { "eslint": "^9.0.0 || ^10.0.0", "vite": ">=5.0.0" }, "optionalPeers": ["eslint", "vite"], "bin": { "paraglide-js": "bin/run.js" } }, "sha512-zm5ybmb7LFY1K/6LwP4ePJ0BX0zrNH7+xqT4pv+Qsw1KE/IrMKoqLXl8K9YN3qQunD+wRXM+08nAWDjHfQ7ozw=="],
 
