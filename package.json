@@ -14,7 +14,7 @@
     "knip": "bun run i18n && knip"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^5.2.9",
+    "@fontsource-variable/fraunces": "^6.0.0",
     "@fontsource/space-mono": "^5.2.9",
     "@plausible-analytics/tracker": "^0.4.5",
     "@tanstack/react-query": "^5.101.0",
