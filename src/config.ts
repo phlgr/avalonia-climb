@@ -10,13 +10,7 @@
 // fast-drying surface film and slow internal moisture, and how fast each dries.
 
 export type RockType =
-  | 'sandstone'
-  | 'granite'
-  | 'gneiss'
-  | 'limestone'
-  | 'gritstone'
-  | 'basalt'
-  | 'conglomerate'
+  'sandstone' | 'granite' | 'gneiss' | 'limestone' | 'gritstone' | 'basalt' | 'conglomerate'
 
 export interface RockProfile {
   /** Fraction (0–1) of rain that soaks into the rock's pores rather than sitting on the surface. */
